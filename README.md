@@ -1,0 +1,1 @@
+![](https://github.com/restinpc/Krini/blob/main/preview.jpg?raw=true)
